@@ -1,0 +1,6 @@
+{
+  "name": "Peça Certa",
+  "description": "Loja online de componentes automóveis e informáticos com catálogo filtrável, carrinho independente, checkout completo e gestão de encomendas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

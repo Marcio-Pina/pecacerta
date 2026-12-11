@@ -1,13 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PeçaCerta — Componentes auto e informáticos</title>
-  <link rel="stylesheet" href="ficheiros.css">
-</head>
-<body>
-<?php require __DIR__ . '/topo.php'; ?>
+<?php $titulo = 'PeçaCerta — Componentes auto e informáticos'; require __DIR__ . '/topo.php'; ?>
 
 <main>
   <!-- Banner / Slider de produtos em destaque -->
@@ -94,7 +85,6 @@
 
 <footer>© <?= date('Y') ?> PeçaCerta — Componentes automóveis e informáticos</footer>
 
-<script src="app.js"></script>
 <script>
 let SLIDES = [];
 let idxSlide = 0;

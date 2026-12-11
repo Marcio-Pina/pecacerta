@@ -1,13 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Catálogo — PeçaCerta</title>
-  <link rel="stylesheet" href="ficheiros.css">
-</head>
-<body>
-<?php require __DIR__ . '/topo.php'; ?>
+<?php $titulo = 'Catálogo — PeçaCerta'; require __DIR__ . '/topo.php'; ?>
 
 <main class="layout-catalogo">
   <!-- Barra lateral de pesquisa e filtros agrupados -->
@@ -87,7 +78,6 @@
 
 <footer>© <?= date('Y') ?> PeçaCerta — Componentes automóveis e informáticos</footer>
 
-<script src="app.js"></script>
 <script>
 const POR_PAGINA = 6;
 let paginaAtual = 1;

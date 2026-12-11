@@ -1,13 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carrinho — PeçaCerta</title>
-  <link rel="stylesheet" href="ficheiros.css">
-</head>
-<body>
-<?php require __DIR__ . '/topo.php'; ?>
+<?php $titulo = 'Carrinho — PeçaCerta'; require __DIR__ . '/topo.php'; ?>
 
 <main>
   <div class="titulo-sec">
@@ -41,7 +32,6 @@
 
 <footer>© <?= date('Y') ?> PeçaCerta — Componentes automóveis e informáticos</footer>
 
-<script src="app.js"></script>
 <script>
 function desenharCarrinho() {
   const vazio = $('#carrinhoVazio');

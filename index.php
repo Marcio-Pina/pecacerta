@@ -99,7 +99,7 @@ function mostrarSlide(i) {
   $('#slideNome').textContent = p.nome;
   $('#slideInfo').textContent = `${p.marca} · ${p.stock > 0 ? p.stock + ' em stock' : 'Esgotado'}`;
   $('#slidePreco').textContent = euros(p.preco);
-  $('#slideImg').src = `api.php?acao=ver&id=${p.id}`;
+  $('#slideImg').src = `conexao.php?acao=ver&id=${p.id}`;
   $('#slideImg').alt = p.nome;
   $('#slideComprar').onclick = () => abrirDetalhes(p);
   $('#pontos').querySelectorAll('button').forEach((b, k) => b.classList.toggle('ativo', k === idxSlide));

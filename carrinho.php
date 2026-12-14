@@ -64,7 +64,7 @@ function desenharCarrinho() {
     );
 
     return el('article', { class: 'item-carrinho' }, [
-      el('img', { src: `api.php?acao=ver&id=${p.id}`, alt: p.nome }),
+      el('img', { src: `conexao.php?acao=ver&id=${p.id}`, alt: p.nome }),
       el('div', {}, [
         el('span', { class: 'cartao-meta', text: `${NOMES_CAT[p.categoria] || p.categoria} · ${p.marca}` }),
         el('h3', { style: 'margin:.2rem 0', text: p.nome }),

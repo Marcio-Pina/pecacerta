@@ -283,7 +283,7 @@ async function api(acao, corpo) {
     opcoes.headers = { 'X-CSRF-Token': CSRF };
     opcoes.body = corpo;
   }
-  const resp = await fetch(`api.php?acao=${encodeURIComponent(acao)}`, opcoes);
+  const resp = await fetch(`conexao.php?acao=${encodeURIComponent(acao)}`, opcoes);
   const dados = await resp.json().catch(() => ({}));
   if (!resp.ok) throw new Error(dados.erro || 'Ocorreu um erro no pedido.');
   return dados;
@@ -390,7 +390,7 @@ function abrirDetalhes(peca) {
   );
   $('#detCorpo').replaceChildren(
     el('div', { class: 'detalhe-box' }, [
-      el('img', { src: `api.php?acao=ver&id=${peca.id}`, alt: peca.nome }),
+      el('img', { src: `conexao.php?acao=ver&id=${peca.id}`, alt: peca.nome }),
       el('div', {}, [
         el('div', { class: 'cartao-meta', text: `${NOMES_CAT[peca.categoria] || peca.categoria} · ${peca.marca}` }),
         el('p', { text: peca.descricao || 'Sem descrição adicional.' }),
@@ -411,7 +411,7 @@ function abrirDetalhes(peca) {
 function criarCartao(p, { admin = false, onEditar = null, onApagar = null } = {}) {
   const semStock = p.stock <= 0;
   const foto = el('div', { class: 'foto' }, [
-    el('img', { src: `api.php?acao=ver&id=${p.id}`, alt: p.nome, loading: 'lazy' }),
+    el('img', { src: `conexao.php?acao=ver&id=${p.id}`, alt: p.nome, loading: 'lazy' }),
     semStock ? el('span', { class: 'selo-esgotado', text: 'Sem stock' }) : null
   ]);
   const corpo = el('div', { class: 'cartao-corpo' }, [
